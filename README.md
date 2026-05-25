@@ -15,7 +15,7 @@
 
 I am an **AI/ML Engineer, Cloud Practitioner, and Mobile App Developer** dedicated to designing high-fidelity intelligent frameworks, low-latency cloud ecosystems, and hyper-fluid mobile applications. 
 
-As a Software Development Lead, I engineer scalable cross-platform products that merge advanced computational models with glassmorphic, micro-interactive user experiences.
+As a **CSE (AI & ML) [2024 - 2028] undergraduate**, I engineer scalable cross-platform products that merge advanced computational models with glassmorphic, micro-interactive user experiences.
 
 ---
 
