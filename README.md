@@ -1,50 +1,81 @@
+<!-- ================= HEADER ================= -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0F1A&height=180&section=header&text=MAYANK%20KUMAR%20SHARMA&fontSize=50&fontColor=A970FF&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:FFFF00&height=220&section=header&text=Mayank%20Kumar%20Sharma&fontSize=42&fontColor=000000&animation=fadeIn&fontAlignY=45"/>
 </p>
 
-# Engineering Lead | Neural Systems Architect
-### Google Gemini Student Community • IEM Kolkata
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&color=FFFF00&size=24&center=true&vCenter=true&width=650&lines=AI+%2F+ML+Engineer;Cloud+Practitioner;React+Native+%2F+Expo+Developer;Full+Stack+Architect" />
+</p>
 
-Computer Science Engineer specializing in **Artificial Intelligence** and **Machine Learning**. My focus lies in developing scalable neural architectures and high-fidelity immersive interfaces that bridge the gap between human intent and machine execution.
+<!-- ================= SYSTEM INITIALIZATION ================= -->
+---
+
+### 📡 System_Init // Core Node Mayank
+
+I am an **AI/ML Engineer, Cloud Practitioner, and Mobile App Developer** dedicated to designing high-fidelity intelligent frameworks, low-latency cloud ecosystems, and hyper-fluid mobile applications. 
+
+As a Software Development Lead, I engineer scalable cross-platform products that merge advanced computational models with glassmorphic, micro-interactive user experiences.
 
 ---
 
-### 🛠 Technical Arsenal
+- 🤖 **Neural Architecture:** Architecting, training, and deploying deep learning pipelines, transformer variants, and autonomous agent systems.
+- 📱 **Cross-Platform Systems:** Engineering fluid native mobile applications utilizing React Native and the Expo ecosystem.
+- ☁️ **Cloud Infrastructure:** Orchestrating highly available, secure serverless cloud matrices and asynchronous automation pipelines.
+- 🚀 **Next-Gen UI/UX:** Designing liquid glass interfaces, heavy motion layouts, and physics-driven interactive web graphics.
 
-**Core Intelligence & Backend**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+---
+
+### 🛠️ Tech Stack & Neural Ecosystem
+
+<p align="center">
+  <!-- Languages & Runtimes -->
+  <img src="https://skillicons.dev/icons?i=python,js,ts,cpp&theme=dark" />
 </p>
 
-**Immersive Frontend & Spatial UI**
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+<p align="center">
+  <!-- Intelligence & Cloud Core -->
+  <img src="https://skillicons.dev/icons?i=pytorch,fastapi,aws,docker&theme=dark" />
 </p>
 
-**Systems & Real-time Engines**
-<p align="left">
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<p align="center">
+  <!-- Client Layer -->
+  <img src="https://skillicons.dev/icons?i=react,nextjs,threejs,tailwind&theme=dark" />
+</p>
+
+<p align="center">
+  <!-- Infrastructure & Repositories -->
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,git,figma&theme=dark" />
+</p>
+
+
+---
+
+### 📊 Runtime Telemetry & Metrics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mayank8159&show_icons=true&theme=tokyonight&title_color=FFFF00&icon_color=FFFF00&bg_color=000000" height="180"/>
+  <img src="https://streak-stats.demolab.com?user=Mayank8159&theme=tokyonight&ring=FFFF00&fire=FFFF00&background=000000" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mayank8159&bg_color=000000&color=FFFF00&line=FFFF00&point=ffffff" width="100%" />
 </p>
 
 ---
 
-### 📊 Performance Metrics
+## 🌐 Connect With The Grid
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mayank8159&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0F1A&title_color=A970FF&text_color=FFFFFF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayank8159&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0F1A&title_color=A970FF&text_color=FFFFFF" width="48%" />
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-FFFF00?style=for-the-badge&logo=linkedin&logoColor=black"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-FFD700?style=for-the-badge&logo=gmail&logoColor=black"/>
+  </a>
 </p>
 
+<!-- ================= FOOTER ================= -->
 <p align="center">
-  <img src="
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFF00,100:000000&height=120&section=footer"/>
+</p>
