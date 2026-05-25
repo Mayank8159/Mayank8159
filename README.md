@@ -53,7 +53,7 @@ As a **CSE (AI & ML) [2024 - 2028] undergraduate**, I engineer scalable cross-pl
 ### 📊 Runtime Telemetry & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mayank8159&show_icons=true&theme=tokyonight&title_color=FFB7C5&icon_color=FF69B4&bg_color=0d1117" height="180"/>
+  
   <img src="https://streak-stats.demolab.com?user=Mayank8159&theme=tokyonight&ring=FF69B4&fire=FF69B4&background=0d1117" height="180"/>
 </p>
 
