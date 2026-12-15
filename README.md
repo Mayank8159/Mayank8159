@@ -122,7 +122,7 @@ Focused on machine learning, deep learning, algorithms, database management, ope
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mayank8159&bg_color=0d1117&color=FFB7C5&line=FF69B4&point=ffffff&area=true&hide_border=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mayank8159&bg_color=0d1117&color=FFB7C5&line=FF69B4&point=ffffff&area=true&hide_border=true"/>
 </p>
 
 <!-- ================= OPPORTUNITIES ================= -->
