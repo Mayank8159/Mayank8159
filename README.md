@@ -36,48 +36,6 @@
 
 <p align="center"><em>My goal is to build reliable AI-powered software that solves meaningful real-world problems.</em></p>
 
-<!-- ================= FEATURED PROJECTS ================= -->
-
-<h2 align="center">🚀 Featured Engineering Projects</h2>
-
-<table align="center">
-  <tr>
-    <th align="center">Project</th>
-    <th align="center">Description</th>
-    <th align="center">Technologies</th>
-  </tr>
-  <tr>
-    <td align="center">💳 <a href="https://github.com/Mayank8159/credit_risk_app"><strong>Prism Credit</strong></a></td>
-    <td align="center">End-to-end ML credit-risk assessment prototype with mobile interfaces and AI-assisted analysis.</td>
-    <td align="center"><code>FastAPI</code> <code>Scikit-learn</code> <code>React Native</code></td>
-  </tr>
-  <tr>
-    <td align="center">🧠 <a href="https://github.com/Mayank8159/EvolZeroLLM"><strong>EvolZero</strong></a></td>
-    <td align="center">Autonomous LLM-powered agent simulation integrating persistent memory, emotional state modelling and reinforcement learning.</td>
-    <td align="center"><code>Python</code> <code>LLMs</code> <code>AWS</code></td>
-  </tr>
-  <tr>
-    <td align="center">🚦 <a href="https://github.com/Mayank8159/Autonomous-Traffic-Monitoring-and-Incident-Management-System"><strong>AI Traffic Management</strong></a></td>
-    <td align="center">Collaborative intelligent traffic monitoring and incident management simulation.</td>
-    <td align="center"><code>PyTorch</code> <code>OpenCV</code> <code>JavaScript</code></td>
-  </tr>
-  <tr>
-    <td align="center">🤖 <a href="https://github.com/Mayank8159/AvaaniAI"><strong>AvaaniAI</strong></a></td>
-    <td align="center">Collaborative multimodal AI companion featuring real-time voice interactions and an animated 3D avatar.</td>
-    <td align="center"><code>Next.js</code> <code>Three.js</code> <code>FastAPI</code></td>
-  </tr>
-  <tr>
-    <td align="center">✈️ <a href="https://github.com/Mayank8159/jet_engine"><strong>AeroGuard</strong></a></td>
-    <td align="center">LSTM-based predictive maintenance prototype for estimating jet engine remaining useful life.</td>
-    <td align="center"><code>TensorFlow</code> <code>FastAPI</code> <code>Next.js</code></td>
-  </tr>
-  <tr>
-    <td align="center">☁️ <a href="https://github.com/Mayank8159/habitTrackerlambda"><strong>Habit Tracker</strong></a></td>
-    <td align="center">Serverless habit management backend with DynamoDB persistence and automated deployment.</td>
-    <td align="center"><code>TypeScript</code> <code>AWS Lambda</code> <code>DynamoDB</code></td>
-  </tr>
-</table>
-
 <!-- ================= TECH STACK ================= -->
 
 <h2 align="center">🛠️ Technical Stack</h2>
